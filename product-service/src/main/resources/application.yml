@@ -4,7 +4,7 @@ spring:
     datasource:
         url: jdbc:postgresql://localhost:5432/product_db
         username: postgres
-        password: vietanh2k5
+        password: ndt2501><
         driver-class-name: org.postgresql.Driver
 
     jpa:
